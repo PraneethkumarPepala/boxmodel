@@ -1,6 +1,7 @@
 .container{
     width: 1092px;
     padding: 40px;
+    margin-left: 40px;
 }
 .class{
     display: inline-table;
@@ -10,4 +11,7 @@
 }
 img{
     width: 100%;
+}
+center{
+    margin-top: 15px;
 }
