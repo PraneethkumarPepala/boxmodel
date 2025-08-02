@@ -1,0 +1,13 @@
+.container{
+    width: 1092px;
+    padding: 40px;
+}
+.class{
+    display: inline-table;
+    max-width: 250px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+img{
+    width: 100%;
+}
